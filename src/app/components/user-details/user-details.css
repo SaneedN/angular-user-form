@@ -1,0 +1,10 @@
+.details-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.details-card {
+  width: 400px;
+  padding: 20px;
+}
